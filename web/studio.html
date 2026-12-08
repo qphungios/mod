@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Tạo Mod Skin — qphungios</title>
+<meta name="description" content="Tự phối trang phục Alok, Ignis, Kapella cho Free Fire, FF MAX và FF VN, Android và iOS. Chọn áo, quần, tóc, giày, hiệu ứng rồi tải file mod.">
+<meta property="og:title" content="Tạo Mod Skin — OGBHAGWAN">
+<meta property="og:description" content="Tự phối trang phục Alok, Ignis, Kapella cho Free Fire, FF MAX và FF VN.">
+<meta property="og:site_name" content="OGBHAGWAN">
+<meta property="og:image" content="/img/favicon-192.png?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+<link rel="stylesheet" href="/css/texdesign.css?v=9">
+<link rel="stylesheet" href="/css/outfit3d.css?v=5">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+
+<main class="page">
+  <section class="hero"><h1>Tạo Mod Skin</h1>
+    <div class="segment mode-seg mt"><a class="active" href="/studio">Nhân vật</a><a href="/guns" data-mode="guns">Súng</a><a href="/items" data-mode="items">Mod lẻ</a><a href="/anims" data-mode="anims">Hoạt ảnh</a><a href="/macdinh">Mặc định</a></div>
+  </section>
+  <div class="notice hidden mb" id="pendingInstall"></div>
+  <div class="picker mb">
+    <div class="field"><label for="platSel">Nền tảng</label><select class="input" id="platSel"></select></div>
+    <div class="field"><label for="edSel">Phiên bản</label><select class="input" id="edSel"></select></div>
+    <div class="field"><label for="charSel">Nhân vật</label><select class="input" id="charSel"></select></div>
+  </div>
+
+  <div class="studio">
+    <div class="stack">
+      <div class="chips scroll" id="familyChips"><span class="sk sk-chip"></span><span class="sk sk-chip"></span><span class="sk sk-chip"></span><span class="sk sk-chip"></span><span class="sk sk-chip"></span><span class="sk sk-chip"></span></div>
+        <div class="row">
+        <div class="search grow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input class="input" id="search" placeholder="Tìm trong mục này…"></div>
+        <label class="muted small hidden" id="vfxOnlyWrap" title="Chỉ hiện trang phục có hiệu ứng VFX đi kèm"><input type="checkbox" id="vfxOnly"> chỉ item có VFX</label>
+        <span class="muted small" id="familyTitle"></span>
+      </div>
+      <div class="search-else hidden" id="searchElse"></div>
+      <div class="family-block hidden" id="familyBlock"></div>
+      <div class="items is-loading" id="items">
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+      </div>
+      <div class="items-more" id="itemsMore"></div>
+      <div class="empty hidden" id="itemsEmpty">Chưa có item nào cho mục này.</div>
+    </div>
+
+    <aside class="sticky stack">
+      <div class="card">
+        <div class="card-head"><h3>Bộ đồ của bạn</h3><div class="row"><button class="btn btn-ghost btn-sm" id="o3dBtn" title="Xem cả bộ đồ trên nhân vật, xoay được">Xem 3D</button><button class="btn btn-ghost btn-sm" id="clearBtn">Xoá hết</button></div></div>
+        <div class="o3d hidden" id="o3d"></div>
+        <div class="pick-list" id="pickList"><div class="muted small">Chưa chọn món nào. Món không chọn sẽ giữ nguyên đồ gốc.</div></div>
+        <div id="warnBox" class="stack mt"></div>
+        <div class="divider"></div>
+        <div class="field" id="voiceField">
+          <label>Giọng nói nhân vật</label>
+          <div class="segment" id="voiceSeg">
+            <button data-v="none" class="active">Giọng gốc</button><button data-v="custom">Âm thanh của bạn</button>
+          </div>
+          <div class="voice-box hidden" id="voiceBox"></div>
+        </div>
+        <!-- FF MAX Android + Nắm đấm có tiếng: kèm bundle hoạt ảnh trong trận (tiếng đấm + VFX khi đấm, cần bật "Hoạt ảnh" trong game) -->
+        <div class="field hidden" id="ingameField">
+          <label>Tiếng đấm trong trận</label>
+          <div class="segment" id="ingameSeg">
+            <button data-v="on" class="active">Có</button><button data-v="off">Không</button>
+          </div>
+          <p class="tiny muted" id="ingameHint"></p>
+        </div>
+        <div class="field hidden" id="skipVfxField">
+          <label>Hiệu ứng trang phục</label>
+          <div class="segment" id="skipVfxSeg">
+            <button type="button" data-v="on" class="active">Có</button><button type="button" data-v="off">Không</button>
+          </div>
+          <p class="tiny muted" id="skipVfxHint"></p>
+        </div>
+        <button class="btn btn-brand btn-lg btn-block" id="buildBtn">Tạo file <span class="badge" id="costBadge"></span></button>
+        <p class="tiny faint mt" id="buildHint"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/texdesign.js?v=18"></script>
+<script src="/js/dynbone.js?v=1"></script>
+<script src="/js/outfit3d.js?v=17"></script>
+<script src="/js/studio.js?v=70"></script>
+</body>
+</html>

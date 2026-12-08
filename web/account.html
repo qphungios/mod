@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Tài khoản — qphungios</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+<main class="page" style="max-width:1000px">
+  <div id="needLogin" class="empty hidden"><p class="mb">Đăng nhập để xem tài khoản của bạn.</p><button class="btn btn-brand" id="lg">Đăng nhập</button></div>
+  <div id="acct" class="hidden">
+    <section class="hero row between">
+      <div class="row"><span class="avatar" id="photoWrap" style="width:56px;height:56px;font-size:22px"></span><div><h1 id="name"></h1><p id="email" class="muted"></p></div></div>
+      <button class="btn btn-sm" id="logoutBtn">Đăng xuất</button>
+    </section>
+    <div class="grid cols-2 mb">
+      <div class="card"><div class="stat"><b id="totalBuilds">0</b><span>file đã tạo</span></div></div>
+      <div class="card"><div class="stat"><b>FREE</b><span>tạo file miễn phí</span></div></div>
+    </div>
+  </div>
+</main>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/account.js?v=9"></script>
+</body>
+</html>

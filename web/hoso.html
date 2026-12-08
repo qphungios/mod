@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Mod Hồ Sơ: Ảnh đại diện, Nền thẻ tên, Khuy cài — qphungios</title>
+<meta name="description" content="Mod hồ sơ Free Fire, FF MAX, FF VN: đổi ảnh đại diện, nền thẻ tên, khuy cài sang ảnh khác trong game hoặc ảnh của riêng bạn.">
+<meta property="og:title" content="Mod Hồ Sơ — OGBHAGWAN">
+<meta property="og:description" content="Đổi ảnh đại diện, nền thẻ tên, khuy cài Free Fire sang ảnh trong game hoặc ảnh của bạn.">
+<meta property="og:site_name" content="OGBHAGWAN">
+<meta property="og:image" content="/img/favicon-192.png?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+<link rel="stylesheet" href="/css/hoso.css?v=1">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+
+<main class="page">
+  <section class="hero"><h1>Tạo Mod Skin</h1>
+    <div class="segment mode-seg mt"><a href="/studio">Nhân vật</a><a href="/guns">Súng</a><a class="active" href="/items">Mod lẻ</a><a href="/anims">Hoạt ảnh</a><a href="/macdinh">Mặc định</a></div>
+  </section>
+  <div class="notice hidden mb" id="hsNote"></div>
+  <div class="picker mb">
+    <div class="field"><label for="platSel">Nền tảng</label><select class="input" id="platSel"></select></div>
+    <div class="field"><label for="edSel">Phiên bản</label><select class="input" id="edSel"></select></div>
+    <div class="field"><label for="kindSel">Loại item</label><select class="input" id="kindSel"></select></div>
+  </div>
+  <p class="small muted mb">File chỉ thay ảnh <b>trên máy bạn</b>: bạn nhìn thấy ảnh mới, người chơi khác vẫn thấy ảnh cũ.</p>
+
+  <div class="studio">
+    <div class="stack">
+      <div class="steps" id="steps">
+        <button class="step active" data-step="cur"><span class="num">1</span><span><b id="curTitle">Ảnh bạn đang dùng</b><small id="curSub">chọn ảnh đang đặt trong game</small></span></button>
+        <button class="step" data-step="want"><span class="num">2</span><span><b>Đổi thành</b><small id="wantSub">ảnh trong game hoặc ảnh của bạn</small></span></button>
+      </div>
+
+      <div class="segment hs-src hidden" id="srcSeg" role="tablist">
+        <button type="button" class="active" data-src="game">Ảnh trong game</button>
+        <button type="button" data-src="own">Ảnh của bạn</button>
+      </div>
+
+      <div id="browse">
+        <div class="row">
+          <div class="search grow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input class="input" id="search" placeholder="Tìm theo tên hoặc mã…" autocomplete="off"></div>
+          <span class="muted small" id="listTitle"></span>
+        </div>
+        <div class="items hs-items" id="items"></div>
+        <div class="empty hidden" id="itemsEmpty">Không có ảnh nào khớp.</div>
+        <button type="button" class="btn btn-block mt hidden" id="moreBtn">Xem thêm</button>
+      </div>
+
+      <div class="card hidden" id="ownCard">
+        <div class="card-head"><h3>Ảnh của bạn</h3><span class="small muted" id="ownSize"></span></div>
+        <div class="hs-own">
+          <div class="hs-preview" id="ownPreview"><span class="muted small">Chưa chọn ảnh</span></div>
+          <div class="stack" style="min-width:0;flex:1">
+            <input type="file" id="ownFile" accept="image/png,image/jpeg,image/webp" class="hidden">
+            <button type="button" class="btn btn-brand" id="ownPick">Chọn ảnh từ máy</button>
+            <p class="tiny muted" id="ownHint"></p>
+            <button type="button" class="btn btn-ghost btn-sm hidden" id="ownClear">Bỏ ảnh này</button>
+          </div>
+        </div>
+        <div class="divider"></div>
+        <h4 class="hs-h4">Chưa có ảnh? Nhờ AI vẽ theo ý bạn</h4>
+        <p class="small muted">Viết điều bạn muốn, web soạn sẵn lệnh đúng kích thước cho game. Dán lệnh vào ChatGPT, Gemini… rồi tải ảnh về và chọn ở trên.</p>
+        <textarea class="input mt" id="aiWish" rows="2" maxlength="300" placeholder="Ví dụ: rồng lửa đỏ đen, mắt phát sáng, có chữ TUONG"></textarea>
+        <div class="hs-chips mt" id="aiStyles"></div>
+        <pre class="hs-prompt mt" id="aiPrompt"></pre>
+        <button type="button" class="btn btn-block mt" id="aiCopy">Chép lệnh AI</button>
+      </div>
+    </div>
+
+    <aside class="sticky stack">
+      <div class="card">
+        <div class="card-head"><h3>Lựa chọn</h3><button class="btn btn-ghost btn-sm" id="clearBtn">Xoá hết</button></div>
+        <div class="pick-list" id="pickList"></div>
+        <div id="warnBox" class="stack mt"></div>
+        <div class="divider"></div>
+        <div class="field hidden" id="mergeField">
+          <label for="mergeSel">Đổi nhiều ảnh cùng lúc? Thêm vào file đã tạo</label>
+          <select class="input" id="mergeSel"></select>
+          <p class="tiny muted">Game đọc chung một thư mục ảnh: gộp vào một file thì dán một lần là đủ.</p>
+        </div>
+        <button class="btn btn-brand btn-lg btn-block" id="buildBtn" disabled>Tạo file <span class="badge" id="costBadge"></span></button>
+        <p class="tiny faint mt" id="buildHint"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/hoso.js?v=4"></script>
+</body>
+</html>

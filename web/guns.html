@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Mod Skin Súng — qphungios</title>
+<meta name="description" content="Đổi skin súng Free Fire, FF MAX, FF VN: chọn súng bạn đang có, chọn skin muốn thành (cùng loại hoặc loại khác), tải file mod. Có hiệu ứng súng nâng cấp.">
+<meta property="og:title" content="Mod Skin Súng — OGBHAGWAN">
+<meta property="og:description" content="Đổi skin súng Free Fire, FF MAX, FF VN: AWM, M4A1, SCAR, MP40… sang skin nâng cấp đầy đủ hiệu ứng.">
+<meta property="og:site_name" content="OGBHAGWAN">
+<meta property="og:image" content="/img/favicon-192.png?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+<link rel="stylesheet" href="/css/view3d.css?v=5">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+
+<main class="page">
+  <section class="hero"><h1>Tạo Mod Skin</h1>
+    <div class="segment mode-seg mt"><a href="/studio">Nhân vật</a><a class="active" href="/guns">Súng</a><a href="/items">Mod lẻ</a><a href="/anims">Hoạt ảnh</a><a href="/macdinh">Mặc định</a></div>
+  </section>
+  <div class="notice hidden mb" id="gunNote"></div>
+  <div class="picker gun-picker mb">
+    <div class="field"><label for="platSel">Nền tảng</label><select class="input" id="platSel"><option value="android">Android</option><option value="ios">iOS</option></select></div>
+    <div class="field"><label for="edSel">Phiên bản</label><select class="input" id="edSel"></select></div>
+    <div class="field"><label for="gunSel">Súng đang có</label><select class="input" id="gunSel"></select></div>
+    <div class="field" id="srcGunField"><label for="srcGunSel">Súng muốn thành</label><select class="input" id="srcGunSel"></select></div>
+  </div>
+  <p class="tiny muted mb" id="crossHint">Muốn đổi sang loại khác thì chọn ở ô <b>Súng muốn thành</b>. Ví dụ đang có UMP, chọn M1887: hình và hiệu ứng là M1887, bắn và nạp đạn vẫn là UMP.</p>
+
+  <div class="studio">
+    <div class="stack">
+      <div class="steps" id="steps">
+        <button class="step active" data-step="to"><span class="num">1</span><span><b>Súng bạn đang có</b><small id="toSub">chọn skin đang dùng trong game</small></span></button>
+        <button class="step" data-step="from"><span class="num">2</span><span><b>Đổi thành skin</b><small id="fromSub">skin muốn nhìn thấy trong game</small></span></button>
+      </div>
+      <div class="catalog-browse" id="catalogBrowse">
+      <div class="row">
+        <div class="search grow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input class="input" id="search" placeholder="Tìm skin súng…"></div>
+        <span class="muted small" id="listTitle"></span>
+      </div>
+      <div class="items is-loading" id="items">
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+      </div>
+      <div class="empty hidden" id="itemsEmpty">Không có skin nào.</div>
+      </div>
+    </div>
+
+    <aside class="sticky stack">
+      <div class="card">
+        <div class="card-head"><h3>Súng của bạn</h3><button class="btn btn-ghost btn-sm" id="clearBtn">Xoá hết</button></div>
+        <div class="pick-list" id="pickList"></div>
+        <div id="warnBox" class="stack mt"></div>
+        <div class="divider"></div>
+        <div class="field hidden" id="soundField">
+          <label>Tiếng súng trong trận</label>
+          <div class="segment" id="soundSeg"><button type="button" data-v="on">Có</button><button type="button" data-v="off">Không</button></div>
+          <p class="tiny muted" id="soundHint"></p>
+        </div>
+        <div class="field hidden" id="mergeField">
+          <label for="mergeSel">Dùng nhiều súng cùng lúc? Thêm vào file đã tạo</label>
+          <select class="input" id="mergeSel"></select>
+          <p class="tiny muted" id="mergeHint"></p>
+          <div id="mergeWarn"></div>
+        </div>
+        <button type="button" class="btn btn-block pick-change" id="changeBtn">Đổi lựa chọn</button>
+        <button class="btn btn-brand btn-lg btn-block" id="buildBtn" disabled>Tạo file <span class="badge" id="costBadge"></span></button>
+        <p class="tiny faint mt" id="buildHint"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/view3d.js?v=15"></script>
+<script src="/js/guns.js?v=46"></script>
+</body>
+</html>

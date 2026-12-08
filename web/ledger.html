@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Lịch sử xu — qphungios</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+<main class="page" style="max-width:860px">
+  <section class="hero"><h1>Lịch sử xu</h1><p>Mỗi lần cộng hoặc trừ xu đều nằm ở đây.</p></section>
+  <div id="needLogin" class="empty hidden"><p class="mb">Đăng nhập để xem lịch sử xu.</p><button class="btn btn-brand" id="lg">Đăng nhập</button></div>
+  <div class="card hidden" id="list">
+    <div class="table-wrap table-cards ledger"><table class="table"><thead><tr><th>Lúc</th><th>Thay đổi</th><th>Nội dung</th></tr></thead><tbody id="ledgerBody" class="reveal"><tr class="sk-row"><td colspan="3"><div class="sk sk-line w3"></div></td></tr><tr class="sk-row"><td colspan="3"><div class="sk sk-line w2"></div></td></tr><tr class="sk-row"><td colspan="3"><div class="sk sk-line w1"></div></td></tr></tbody></table></div>
+  </div>
+</main>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/ledger.js?v=3"></script>
+</body>
+</html>

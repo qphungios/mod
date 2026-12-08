@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Quản trị — MOD SKIN FF (local)</title>
+<link rel="icon" href="/img/favicon.svg">
+<link rel="stylesheet" href="/css/style.css">
+<style>
+  .adm{max-width:1100px;margin:0 auto;padding:24px 16px 80px}
+  .adm h1{font-size:24px;margin:0 0 4px}
+  .adm .row{display:flex;gap:12px;flex-wrap:wrap}
+  .stat{flex:1 1 160px;background:var(--card,#16181d);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:14px}
+  .stat b{display:block;font-size:26px}
+  .stat span{font-size:12px;opacity:.7}
+  table{width:100%;border-collapse:collapse;margin-top:8px;font-size:13px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid rgba(255,255,255,.07)}
+  th{font-size:11px;text-transform:uppercase;letter-spacing:.06em;opacity:.6}
+  input[type=number],input[type=text]{width:110px;background:#0e1014;border:1px solid rgba(255,255,255,.12);color:inherit;border-radius:8px;padding:6px 8px}
+  .btn{display:inline-block;padding:7px 12px;border-radius:8px;border:1px solid rgba(255,255,255,.14);background:#1b1e25;color:inherit;cursor:pointer;font-size:12px}
+  .btn-brand{background:#ffb703;color:#111;border-color:#ffb703;font-weight:700}
+  .tag{font-size:11px;padding:2px 7px;border-radius:99px;background:rgba(255,255,255,.1)}
+  .ok{color:#52d273}.danger{color:#ff6b6b}
+  .panel{background:var(--card,#16181d);border:1px solid rgba(255,255,255,.08);border-radius:12px;padding:16px;margin-top:18px}
+  .muted{opacity:.6}
+</style>
+</head>
+<body>
+<main class="adm">
+  <h1>Quản trị cục bộ</h1>
+  <p class="muted small">Bản sao chạy trên máy bạn. Đăng nhập bằng tài khoản admin đầu tiên (người tạo đầu tiên trên máy này).</p>
+
+  <div id="login" class="panel hidden">
+    <h3>Đăng nhập admin</h3>
+    <div class="row" style="margin-top:10px">
+      <input type="text" id="who" placeholder="email hoặc tên" style="width:260px">
+      <button class="btn btn-brand" id="go">Vào</button>
+    </div>
+    <p class="muted small" id="loginMsg" style="margin-top:8px"></p>
+  </div>
+
+  <div id="app" class="hidden">
+    <div class="row" style="margin-top:16px">
+      <div class="stat"><b id="s-users">—</b><span>Người dùng</span></div>
+      <div class="stat"><b id="s-builds">—</b><span>Tổng file đã tạo</span></div>
+      <div class="stat"><b id="s-today">—</b><span>File hôm nay</span></div>
+      <div class="stat"><b id="s-coins">—</b><span>Tổng xu trong hệ thống</span></div>
+    </div>
+
+    <div class="panel">
+      <h3>Cấu hình</h3>
+      <div class="row" style="margin-top:10px;align-items:center;gap:18px">
+        <label class="small">Xu mỗi lần tạo file <input type="number" id="c-buildCost"></label>
+        <label class="small">Xu cho tài khoản mới <input type="number" id="c-signupBonus"></label>
+        <label class="small">Xu mỗi link (kiếm xu) <input type="number" id="c-earnLink"></label>
+        <label class="small">Giới hạn link/ngày <input type="number" id="c-earnLinkDailyMax"></label>
+        <button class="btn btn-brand" id="saveCfg">Lưu</button>
+      </div>
+      <p class="muted small" id="cfgMsg" style="margin-top:8px"></p>
+    </div>
+
+    <div class="panel">
+      <h3>Người dùng</h3>
+      <table><thead><tr><th>Tên</th><th>Xu</th><th>Quyền</th><th>Trạng thái</th><th>Tạo lúc</th><th></th></tr></thead>
+      <tbody id="users"></tbody></table>
+    </div>
+
+    <div class="panel">
+      <h3>File đã tạo</h3>
+      <table><thead><tr><th>Lúc</th><th>Người dùng</th><th>Nhân vật</th><th>Bản</th><th>Dung lượng</th><th>Tên file</th></tr></thead>
+      <tbody id="builds"></tbody></table>
+    </div>
+  </div>
+</main>
+
+<script>
+const TOKEN_KEY = "msff_dev_token";
+const token = () => localStorage.getItem(TOKEN_KEY);
+async function api(path, opt = {}) {
+  const h = { "Content-Type": "application/json" };
+  if (token()) h.Authorization = "Bearer " + token();
+  const r = await fetch(path, { method: opt.method || "GET", headers: h, body: opt.body ? JSON.stringify(opt.body) : undefined, credentials: "same-origin" });
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) { const e = new Error(d.error || ("Lỗi " + r.status)); e.status = r.status; throw e; }
+  return d;
+}
+const $ = (s) => document.querySelector(s);
+const fmt = (n) => Number(n || 0).toLocaleString("vi-VN");
+const sz = (b) => b > 1048576 ? (b / 1048576).toFixed(2) + " MB" : (b / 1024).toFixed(0) + " KB";
+
+async function load() {
+  const [st, us, bl, cfg] = await Promise.all([api("/api/admin/stats"), api("/api/admin/users"), api("/api/admin/builds"), api("/api/admin/config")]);
+  $("#s-users").textContent = fmt(st.users);
+  $("#s-builds").textContent = fmt(st.builds);
+  $("#s-today").textContent = fmt(st.buildsToday);
+  $("#s-coins").textContent = fmt(st.coins);
+  $("#c-buildCost").value = cfg.buildCost ?? 1;
+  $("#c-signupBonus").value = cfg.signupBonus ?? 20;
+  $("#c-earnLink").value = cfg.earnLink ?? 4;
+  $("#c-earnLinkDailyMax").value = cfg.earnLinkDailyMax ?? 10;
+  $("#users").innerHTML = us.users.map((u) => `<tr>
+    <td>${u.name}${u.is_admin ? ' <span class="tag">admin</span>' : ""}</td>
+    <td><input type="number" value="${u.coins}" data-coins="${u.name}"></td>
+    <td>${u.is_admin ? "Admin" : "User"}</td>
+    <td class="${u.banned ? "danger" : "ok"}">${u.banned ? "Khoá" : "Hoạt động"}</td>
+    <td class="muted">${u.created}</td>
+    <td><button class="btn" data-save="${u.name}">Lưu</button>
+        <button class="btn" data-ban="${u.name}" data-banned="${u.banned ? 1 : 0}">${u.banned ? "Mở khoá" : "Khoá"}</button></td>
+  </tr>`).join("") || `<tr><td colspan="6" class="muted">Chưa có ai</td></tr>`;
+  $("#builds").innerHTML = bl.builds.map((b) => `<tr>
+    <td class="muted">${b.at}</td><td>${b.user}</td><td>${b.character || "—"}</td>
+    <td>${b.edition || "—"} / ${b.platform || "—"}</td><td>${sz(b.size)}</td><td class="muted">${b.filename || ""}</td>
+  </tr>`).join("") || `<tr><td colspan="6" class="muted">Chưa có file nào</td></tr>`;
+
+  document.querySelectorAll("[data-save]").forEach((b) => b.onclick = async () => {
+    const name = b.dataset.save;
+    const coins = document.querySelector(`[data-coins="${name}"]`).value;
+    await api("/api/admin/user", { method: "POST", body: { name, coins: Number(coins) } });
+    b.textContent = "Đã lưu"; setTimeout(() => b.textContent = "Lưu", 1200);
+  });
+  document.querySelectorAll("[data-ban]").forEach((b) => b.onclick = async () => {
+    const name = b.dataset.ban, banned = b.dataset.banned === "1";
+    await api("/api/admin/user", { method: "POST", body: { name, banned: !banned } });
+    load();
+  });
+}
+
+$("#saveCfg").onclick = async () => {
+  await api("/api/admin/config", { method: "POST", body: {
+    buildCost: Number($("#c-buildCost").value), signupBonus: Number($("#c-signupBonus").value),
+    earnLink: Number($("#c-earnLink").value), earnLinkDailyMax: Number($("#c-earnLinkDailyMax").value)
+  }});
+  $("#cfgMsg").textContent = "Đã lưu cấu hình.";
+};
+
+$("#go").onclick = async () => {
+  const v = $("#who").value.trim();
+  if (!v) return;
+  localStorage.setItem(TOKEN_KEY, "dev:" + v);
+  try { const me = await api("/api/me"); if (!me.user.isAdmin) { $("#loginMsg").textContent = "Tài khoản này không phải admin."; return; }
+    $("#login").classList.add("hidden"); $("#app").classList.remove("hidden"); load();
+  } catch (e) { $("#loginMsg").textContent = e.message; }
+};
+
+(async () => {
+  if (!token()) { $("#login").classList.remove("hidden"); return; }
+  try { const me = await api("/api/me"); if (!me.user.isAdmin) throw new Error(); $("#app").classList.remove("hidden"); load(); }
+  catch { $("#login").classList.remove("hidden"); }
+})();
+</script>
+</body>
+</html>

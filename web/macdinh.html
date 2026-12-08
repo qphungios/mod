@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Mod Nắm Đấm Mặc Định: chạy nhanh + nằm ra hào quang, có sẵn tiếng — qphungios</title>
+<meta name="description" content="Mod nắm đấm mặc định cho mọi nhân vật FF MAX, FF VN: tay không chạy nhanh + nằm bật hào quang tay, đấm ra hiệu ứng skin nắm đấm (Chidori, Long Trảo Quyền, Hắc Ảnh...) kèm sẵn tiếng, không cần tải dữ liệu.">
+<meta property="og:title" content="Mod Nắm Đấm Mặc Định — OGBHAGWAN">
+<meta property="og:description" content="Tay không + chạy nhanh + nằm: hào quang tay, đấm ra hiệu ứng và tiếng skin nắm đấm cho mọi nhân vật.">
+<meta property="og:site_name" content="OGBHAGWAN">
+<meta property="og:image" content="/img/favicon-192.png?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+
+<main class="page">
+  <section class="hero"><h1>Tạo Mod Skin</h1>
+    <div class="segment mode-seg mt"><a href="/studio">Nhân vật</a><a href="/guns">Súng</a><a href="/items">Mod lẻ</a><a href="/anims">Hoạt ảnh</a><a class="active" href="/macdinh">Mặc định</a></div>
+  </section>
+  <div class="notice hidden mb" id="fdNote"></div>
+  <div class="picker mb">
+    <div class="field"><label for="platSel">Nền tảng</label><select class="input" id="platSel"></select></div>
+    <div class="field"><label for="edSel">Phiên bản</label><select class="input" id="edSel"></select></div>
+    <div class="field"><label for="runSel">Dáng chạy</label><select class="input" id="runSel"></select></div>
+  </div>
+  <p class="small muted mb" id="runHint"></p>
+
+  <div class="studio">
+    <div class="stack">
+      <div class="card">
+        <div class="card-head"><h3>Mod Nắm Đấm Mặc Định</h3><button class="btn btn-ghost btn-sm" id="howBtn">Cách dùng</button></div>
+        <p class="small muted">Dùng cho <b>mọi nhân vật</b>, không cần file nhân vật. Tay không (không cầm katana, chảo…) + <b>chạy nhanh</b> + <b>nằm</b> để bật hào quang hai tay; đấm là ra hiệu ứng và tiếng của skin đã chọn. Một file chạy cho cả nhân vật nam và nữ.</p>
+      </div>
+      <div class="card">
+        <div class="card-head"><h3>Chọn skin nắm đấm</h3><span class="small muted" id="skinCount"></span></div>
+        <div class="items" id="skins"></div>
+      </div>
+      <!-- 02/12/2026: Hoạt ảnh + Dáng chạy + Nắm đấm dùng chung MỘT file optionalab_maxanimation -> chọn hết ở đây, tạo một lần -->
+      <div class="card hidden" id="animCard">
+        <div class="card-head"><h3>Thêm hoạt ảnh vào cùng file</h3><span class="small muted">tuỳ chọn</span></div>
+        <p class="small muted">Nắm đấm, dáng chạy và hoạt ảnh nằm chung <b>một file</b> trong game. Muốn có cái nào thì chọn luôn ở đây, tạo một lần là đủ, không cần tạo riêng rồi gộp.</p>
+        <div class="picker mt" id="animSels"></div>
+        <p class="tiny muted mt">Xem hình từng bộ ở trang <a class="link" href="/anims">Hoạt ảnh</a>. Lựa chọn ở hai trang tự theo nhau.</p>
+      </div>
+    </div>
+
+    <aside class="sticky stack">
+      <div class="card">
+        <div class="card-head"><h3>Lựa chọn</h3></div>
+        <div class="pick-list" id="pickList"></div>
+        <label class="row mt small" style="gap:8px;cursor:pointer"><input type="checkbox" id="auraChk" checked> Hào quang tay khi chạy nhanh + nằm</label>
+        <label class="row small" style="gap:8px;cursor:pointer;margin-top:6px"><input type="checkbox" id="soundChk" checked> Kèm sẵn tiếng nắm đấm (không cần tải dữ liệu)</label>
+        <div id="warnBox" class="stack mt"></div>
+        <div class="divider"></div>
+        <button class="btn btn-brand btn-lg btn-block" id="buildBtn" disabled>Tạo file <span class="badge" id="costBadge"></span></button>
+        <p class="tiny faint mt" id="buildHint"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/maxanimshare.js?v=1"></script>
+<script src="/js/macdinh.js?v=9"></script>
+</body>
+</html>

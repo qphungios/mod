@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Hoạt ảnh trong trận: Hồi máu, Cửa sổ, Lốp xe, Dáng chạy — qphungios</title>
+<meta name="description" content="Mod hoạt ảnh trong trận FF MAX, FF VN: hồi máu, nhảy qua cửa sổ, nhảy lên lốp xe Mộng Cảnh, Hỏa Băng, Thần Ma, hiệu ứng theo trang phục (Madara, Tử Long, Ryomen Sukuna...) và đổi dáng chạy.">
+<meta property="og:title" content="Hoạt ảnh trong trận — OGBHAGWAN">
+<meta property="og:description" content="Hồi máu, nhảy cửa sổ, nhảy lốp xe Mộng Cảnh / Hỏa Băng / Thần Ma và dáng chạy cho Free Fire.">
+<meta property="og:site_name" content="OGBHAGWAN">
+<meta property="og:image" content="/img/favicon-192.png?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+
+<main class="page">
+  <section class="hero"><h1>Tạo Mod Skin</h1>
+    <div class="segment mode-seg mt"><a href="/studio">Nhân vật</a><a href="/guns">Súng</a><a href="/items">Mod lẻ</a><a class="active" href="/anims">Hoạt ảnh</a><a href="/macdinh">Mặc định</a></div>
+  </section>
+  <div class="notice hidden mb" id="animNote"></div>
+  <div class="picker gun-picker mb">
+    <div class="field"><label for="platSel">Nền tảng</label><select class="input" id="platSel"></select></div>
+    <div class="field"><label for="edSel">Phiên bản</label><select class="input" id="edSel"></select></div>
+    <div class="field"><label for="runSel">Dáng chạy</label><select class="input" id="runSel"></select></div>
+    <!-- 02/12/2026: Nắm đấm mặc định (trang /macdinh) chọn kèm ngay tại đây -> một file có đủ -->
+    <div class="field"><label for="fistSel">Nắm đấm mặc định</label><select class="input" id="fistSel"></select></div>
+  </div>
+  <p class="small muted mb" id="runHint"></p>
+
+  <div class="studio">
+    <div class="stack" id="kinds"></div>
+
+    <aside class="sticky stack">
+      <div class="card">
+        <div class="card-head"><h3>Lựa chọn</h3><button class="btn btn-ghost btn-sm" id="clearBtn">Đặt lại</button></div>
+        <div class="pick-list" id="pickList"></div>
+        <div class="field hidden mt" id="mergeField">
+          <label for="mergeSel">Gộp với file Nhân vật (có Tiếng đấm trong trận)</label>
+          <select class="input" id="mergeSel"></select>
+          <p class="tiny muted" id="mergeHint"></p>
+        </div>
+        <div id="warnBox" class="stack mt"></div>
+        <div class="divider"></div>
+        <button class="btn btn-brand btn-lg btn-block" id="buildBtn" disabled>Tạo file <span class="badge" id="costBadge"></span></button>
+        <p class="tiny faint mt" id="buildHint"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/maxanimshare.js?v=1"></script>
+<link rel="stylesheet" href="/css/motion3d.css?v=3">
+<script src="/js/motion3d.js?v=8"></script>
+<script src="/js/anims.js?v=9"></script>
+</body>
+</html>

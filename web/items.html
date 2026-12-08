@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="/js/theme.js?v=4"></script>
+<script src="/js/gate.js?v=1" defer></script>
+<title>Mod Lẻ: Nắm đấm, Lựu đạn, Bom keo, Hành động — qphungios</title>
+<meta name="description" content="Mod lẻ Free Fire, FF MAX, FF VN: đổi nắm đấm, lựu đạn, bom keo, hành động, hòm xác, xe, dù, ván lướt, skywing, xuất hiện, ba lô bất kỳ thành item khác, đầy đủ hiệu ứng.">
+<meta property="og:title" content="Mod Lẻ — OGBHAGWAN">
+<meta property="og:description" content="Đổi nắm đấm / lựu đạn / bom keo / hành động… Free Fire sang item khác, full hiệu ứng.">
+<meta property="og:site_name" content="OGBHAGWAN">
+<meta property="og:image" content="/img/favicon-192.png?v=4">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/img/favicon-192.png?v=4" type="image/png" sizes="192x192"><link rel="icon" href="/img/favicon.svg?v=4" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/apple-touch-icon.png?v=4">
+<link rel="stylesheet" href="/css/style.css?v=77">
+<link rel="stylesheet" href="/css/texdesign.css?v=9">
+<link rel="stylesheet" href="/css/view3d.css?v=5">
+<link rel="stylesheet" href="/css/motion3d.css?v=3">
+<link rel="stylesheet" href="/css/outfit3d.css?v=5">
+</head>
+<body>
+<div class="boot" id="boot" role="status" aria-label="Đang mở"><div class="boot-mark"><span class="logo lg">O</span><span class="boot-name">qphungios</span><i class="boot-line"></i></div></div>
+<header class="topbar" id="topbar"></header>
+<div class="notice hidden" id="announcement" style="border-radius:0;text-align:center"></div>
+
+<main class="page">
+  <section class="hero"><h1>Tạo Mod Skin</h1>
+    <div class="segment mode-seg mt"><a href="/studio">Nhân vật</a><a href="/guns">Súng</a><a class="active" href="/items">Mod lẻ</a><a href="/anims">Hoạt ảnh</a><a href="/macdinh">Mặc định</a></div>
+  </section>
+  <div class="notice hidden mb" id="itemNote"></div>
+  <div class="picker mb">
+    <div class="field"><label for="platSel">Nền tảng</label><select class="input" id="platSel"></select></div>
+    <div class="field"><label for="edSel">Phiên bản</label><select class="input" id="edSel"></select></div>
+    <div class="field"><label for="catSel">Loại item</label><select class="input" id="catSel"></select></div>
+    <div class="field hidden" id="groupField"><label for="groupSel" id="groupLabel">Nhóm</label><select class="input" id="groupSel"></select></div>
+  </div>
+  <p class="small muted mb" id="catHint"></p>
+
+  <div class="studio">
+    <div class="stack">
+      <div class="steps" id="steps">
+        <button class="step active" data-step="to"><span class="num">1</span><span><b>Item bạn đang có</b><small id="toSub">chọn item đang dùng trong game</small></span></button>
+        <button class="step" data-step="from"><span class="num">2</span><span><b>Đổi thành</b><small id="fromSub">item muốn nhìn thấy trong game</small></span></button>
+      </div>
+      <div class="catalog-browse" id="catalogBrowse">
+      <div class="row">
+        <div class="search grow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input class="input" id="search" placeholder="Tìm item…"></div>
+        <label class="muted small hidden" id="fxOnlyWrap" title="Game chỉ phát hiệu ứng/âm thanh mà item bạn đang có vốn có — chọn item có nhãn VFX / ÂM để mod có đủ hiệu ứng và tiếng"><input type="checkbox" id="fxOnly"> chỉ item có hiệu ứng/âm thanh</label>
+        <span class="muted small" id="listTitle"></span>
+      </div>
+      <div class="td-self hidden" id="selfBar"></div>
+      <div class="items is-loading" id="items">
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+        <div class="item skel" aria-hidden="true"><div class="thumb sk"></div><div class="name sk"></div></div>
+      </div>
+      <div class="empty hidden" id="itemsEmpty">Không có item nào.</div>
+      </div>
+    </div>
+
+    <aside class="sticky stack">
+      <div class="card">
+        <div class="card-head"><h3>Lựa chọn</h3><button class="btn btn-ghost btn-sm" id="clearBtn">Xoá hết</button></div>
+        <div class="pick-list" id="pickList"></div>
+        <div id="warnBox" class="stack mt"></div>
+        <div class="divider"></div>
+        <div class="field hidden" id="mergeField">
+          <label for="mergeSel">Dùng nhiều mod lẻ cùng lúc? Thêm vào file đã tạo</label>
+          <select class="input" id="mergeSel"></select>
+          <p class="tiny muted" id="mergeHint"></p>
+          <div id="mergeWarn"></div>
+        </div>
+        <button type="button" class="btn btn-block pick-change" id="changeBtn">Đổi lựa chọn</button>
+        <button class="btn btn-brand btn-lg btn-block" id="buildBtn" disabled>Tạo file <span class="badge" id="costBadge"></span></button>
+        <p class="tiny faint mt" id="buildHint"></p>
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer class="footer" id="footer"></footer>
+<script src="/js/common.js?v=45"></script>
+<script src="/js/texdesign.js?v=18"></script>
+<script src="/js/motion3d.js?v=8"></script>
+<script src="/js/view3d.js?v=15"></script>
+<script src="/js/outfit3d.js?v=17"></script>
+<script src="/js/items.js?v=53"></script>
+</body>
+</html>
