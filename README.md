@@ -1,6 +1,6 @@
 # qphungios — Free File Builder
 
-Rebranded source project maintained by ASHOK. Existing item catalogs, thumbnails, motion assets, and builder pages are preserved.
+Rebranded source project maintained by qphungios. Existing item catalogs, thumbnails, motion assets, and builder pages are preserved.
 
 ## Run locally
 
@@ -21,7 +21,7 @@ All builder costs are set to zero. The Create File actions generate ZIP files an
 ## Branding and contact
 
 - Website: qphungios
-- Owner: ASHOK
+- Owner: qphungios
 - Telegram channel: https://t.me/qphungioz
 - Telegram contact: https://t.me/qphungios
 
