@@ -1,0 +1,2 @@
+/* OGBHAGWAN theme bootstrap. No third-party analytics or previous-owner tracking. */
+try{var q=new URLSearchParams(location.search),t=q.get("client")==="skinff"?q.get("theme"):null;localStorage.removeItem("msff_theme");if(t==="light"||t==="dark")localStorage.setItem("msff_theme_pick",t);else t=localStorage.getItem("msff_theme_pick");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme:light)").matches?"light":"dark";document.documentElement.setAttribute("data-theme",t)}catch(e){}
