@@ -1,0 +1,2175 @@
+{
+  "site": {
+    "siteName": "OGBHAGWAN",
+    "tagline": "Free tools · Created by ASHOK",
+    "announcement": "OGBHAGWAN — miễn phí tạo và tải file trực tiếp.",
+    "maintenance": false,
+    "buildCost": 0,
+    "ingameFistCost": 0,
+    "signupBonus": 0,
+    "earnLink": 0,
+    "earnLinkDailyMax": 0,
+    "firstEarnBonus": 0,
+    "earnRequireVerified": false,
+    "earnStepSeconds": 10,
+    "freeRedownloadHours": 24,
+    "contacts": [
+      {
+        "type": "telegram",
+        "label": "Telegram Channel",
+        "value": "https://t.me/ogios1"
+      },
+      {
+        "type": "telegram",
+        "label": "Contact ASHOK",
+        "value": "https://t.me/khatri_ashok04"
+      }
+    ],
+    "pay": {
+      "enabled": false,
+      "packages": [],
+      "bankCode": "",
+      "accountName": "ASHOK"
+    },
+    "ios": {
+      "enabled": true,
+      "note": "iOS tạm tắt (24/10) — sẽ bổ sung full tài nguyên iOS sau."
+    },
+    "shop": {
+      "enabled": false,
+      "intro": "",
+      "listings": [
+        {
+          "id": "thu-mua-acc",
+          "title": "Thu mua acc Free Fire",
+          "text": "Nhận thu mua acc Free Fire số lượng lớn giá cao, thu tất cả liên kết không giam, giải ngân ngay. Nhận cho thuê tài khoản Free Fire full 7.",
+          "badge": "",
+          "price": "",
+          "image": "/img/thu-mua-acc.jpg",
+          "copy": "@khatri_ashok04",
+          "copyLabel": "Copy Telegram",
+          "link": "https://t.me/khatri_ashok04",
+          "linkLabel": "Telegram",
+          "note": "Nhắn \"modlite\" giới thiệu là được ưu tiên và hỗ trợ nhiệt tình nhiều vấn đề."
+        }
+      ]
+    },
+    "voice": {
+      "enabled": true,
+      "minSeconds": 0.3,
+      "maxSeconds": 2
+    },
+    "guns": {
+      "enabled": true,
+      "ios": true,
+      "buildCost": 0,
+      "soundCost": 0,
+      "note": ""
+    },
+    "items": {
+      "enabled": true,
+      "buildCost": 0,
+      "note": "Mod bom keo độc lạ thì đừng leo cao quá --> kẻo ban"
+    },
+    "anims": {
+      "enabled": true,
+      "note": ""
+    },
+    "design": {
+      "enabled": true
+    },
+    "fistdef": {
+      "enabled": true,
+      "note": ""
+    },
+    "profile": {
+      "enabled": true,
+      "ios": true,
+      "note": ""
+    },
+    "guideVideo": {
+      "android": "https://t.me/ogios1",
+      "ios": "https://t.me/ogios1"
+    },
+    "watch": {
+      "on": false,
+      "title": "Bot AI làm gì cũng được",
+      "text": "Nói nó làm phim heo coi",
+      "url": "https://t.me/ogios1",
+      "id": "24349205666c1077"
+    },
+    "home": {
+      "kicker": "",
+      "headline": "Tự phối trang phục Free Fire.",
+      "lead": "Chọn nhân vật, áo, quần, tóc và hiệu ứng. Tải file cho Android và iOS.",
+      "highlights": [
+        {
+          "title": "SkinFF V6.0",
+          "text": "- Tự Tạo Mod Full Skin\n- Fix Lag - Tăng Nhạy\n- Tự Tạo Skin\n- Proxy - Nhẹ Tâm",
+          "badge": "Mới",
+          "platform": "android",
+          "image": "/api/home-banner/qdDpz1kSeyPzpQ.png",
+          "link": "https://www.mediafire.com/file/a7lainjw9r5gpg4/SkinFF-v6.0.apk/file",
+          "cta": "Xem"
+        }
+      ]
+    },
+    "notices": [
+      {
+        "id": "nmxadkx40",
+        "at": "2026-12-05T12:15:00.000Z",
+        "kind": "update",
+        "title": "Mod độc lạ",
+        "text": "Đã thêm nhiều bộ mod độc lạ trong phần gói đồ",
+        "link": "/studio"
+      },
+      {
+        "id": "nmx92goao",
+        "at": "2026-12-04T14:16:00.000Z",
+        "kind": "update",
+        "title": "Súng độc lạ",
+        "text": "Đã thêm vài khẩu súng trong phần Súng - mod thành - súng độc lạ",
+        "link": "/guns"
+      }
+    ],
+    "engine": 289
+  },
+  "firebase": null,
+  "authMode": "local",
+  "characters": [
+    {
+      "key": "alok",
+      "name": "Alok",
+      "full": "Alok (Awakening)",
+      "selectName": "Alok thức tỉnh",
+      "bundle": "optionalab_avatar_66",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "multi": [],
+      "defaults": {
+        "Head": "head_streamerguy_90b681d2",
+        "Skin": {
+          "internal_name": "body_plain"
+        }
+      },
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "ignis",
+      "name": "Ignis",
+      "full": "Ignis (Superteen)",
+      "selectName": "Ignis (có hiệu ứng quần áo VFX)",
+      "bundle": "optionalab_avatar_68",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim",
+        "Fist",
+        "Effect"
+      ],
+      "labels": {
+        "Head": "Vẽ mặt",
+        "Hair": "Tóc / Mũ",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [
+        "Effect"
+      ],
+      "defaults": {
+        "Skin": {
+          "internal_name": "body_plain"
+        },
+        "Head": "head_streamerguy_daf3a7a9"
+      },
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh",
+        "Fist": "Nắm đấm",
+        "Effect": "Hiệu ứng"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim",
+        "Fist",
+        "Effect"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "natri",
+      "name": "Nairi",
+      "full": "Nairi (WinterGuy)",
+      "bundle": "optionalab_avatar_41",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "dimitri",
+      "name": "Dimitri",
+      "full": "Dimitri (MusicBro)",
+      "bundle": "optionalab_avatar_38",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Kính / Mặt nạ"
+      },
+      "multi": [],
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "alvaro",
+      "name": "Alvaro",
+      "full": "Alvaro (Demolitionist)",
+      "bundle": "optionalab_avatar_26",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "alvaro_rageblast",
+      "name": "Alvaro Thức Tỉnh",
+      "full": "Alvaro Thức Tỉnh (Demolitionist_Awakening)",
+      "bundle": "optionalab_avatar_64",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "andrew_the_fierce",
+      "name": "Andrew Nhiệt huyết",
+      "full": "Andrew Nhiệt huyết (Andrew_Awakening)",
+      "bundle": "optionalab_avatar_44",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "chrono",
+      "name": "Chrono",
+      "full": "Chrono (Bounty)",
+      "bundle": "optionalab_avatar_32",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "d_bee",
+      "name": "D-bee",
+      "full": "D-bee (StreetBeat)",
+      "bundle": "optionalab_avatar_36",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "hayato_firebrand",
+      "name": "Hayato Hoả quyền",
+      "full": "Hayato Hoả quyền (Hayato_Awakening)",
+      "bundle": "optionalab_avatar_29",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "jai",
+      "name": "Jai",
+      "full": "Jai (SwatGuy)",
+      "bundle": "optionalab_avatar_30",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "joseph",
+      "name": "Joseph",
+      "full": "Joseph (Playboy)",
+      "bundle": "optionalab_avatar_24",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "jota",
+      "name": "Jota",
+      "full": "Jota (Parkourguy)",
+      "bundle": "optionalab_avatar_27",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "k",
+      "name": "K",
+      "full": "K (Professor)",
+      "bundle": "optionalab_avatar_31",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "kairos",
+      "name": "Kairos",
+      "full": "Kairos (Dualman)",
+      "bundle": "optionalab_avatar_71",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "koda",
+      "name": "Koda",
+      "full": "Koda (Auroraboy)",
+      "bundle": "optionalab_avatar_74",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "luqueta",
+      "name": "Luqueta",
+      "full": "Luqueta (SoccerStar)",
+      "bundle": "optionalab_avatar_28",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "nero",
+      "name": "Nero",
+      "full": "Nero (Dreamlandboy)",
+      "bundle": "optionalab_avatar_77",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "orion",
+      "name": "Orion",
+      "full": "Orion (Villain)",
+      "bundle": "optionalab_avatar_63",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "oscar",
+      "name": "Oscar",
+      "full": "Oscar (CityHeroBoy)",
+      "bundle": "optionalab_avatar_75",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "otho",
+      "name": "Otho",
+      "full": "Otho (MuertoGuy)",
+      "bundle": "optionalab_avatar_40",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "ray",
+      "name": "Ray",
+      "full": "Ray (EclipseMan)",
+      "bundle": "optionalab_avatar_79",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "ryden",
+      "name": "Ryden",
+      "full": "Ryden (Geek)",
+      "bundle": "optionalab_avatar_70",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "santino",
+      "name": "Santino",
+      "full": "Santino (Designer)",
+      "bundle": "optionalab_avatar_62",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "shirou",
+      "name": "Shirou",
+      "full": "Shirou (Delivery)",
+      "bundle": "optionalab_avatar_34",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "skyler",
+      "name": "Skyler",
+      "full": "Skyler (Superstar)",
+      "bundle": "optionalab_avatar_33",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "thiva",
+      "name": "Thiva",
+      "full": "Thiva (MusicBro_Black)",
+      "bundle": "optionalab_avatar_37",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "wolfrahh",
+      "name": "Wolfrahh",
+      "full": "Wolfrahh (StreamerGuy)",
+      "bundle": "optionalab_avatar_53",
+      "gender": "male",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nam"
+    },
+    {
+      "key": "kapella",
+      "name": "Kapella",
+      "full": "Kapella (KpopSinger)",
+      "selectName": "Kapella có VFX trong sảnh",
+      "bundle": "optionalab_avatar_48",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim",
+        "Fist",
+        "Effect"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [
+        "Effect"
+      ],
+      "locks": [
+        [
+          "Anim",
+          "Fist"
+        ]
+      ],
+      "ingameFist": false,
+      "gender": "female",
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh",
+        "Fist": "Nắm đấm",
+        "Effect": "Hiệu ứng"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim",
+        "Fist",
+        "Effect"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "a_patroa",
+      "name": "A-Patroa",
+      "full": "A-Patroa (RhythmGirl)",
+      "bundle": "optionalab_avatar_57",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "dasha",
+      "name": "Dasha",
+      "full": "Dasha (PartyGirl)",
+      "bundle": "optionalab_avatar_14",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "iris",
+      "name": "Iris",
+      "full": "Iris (Crazygirl)",
+      "bundle": "optionalab_avatar_58",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "kassie",
+      "name": "Kassie",
+      "full": "Kassie (Electricgirl)",
+      "bundle": "optionalab_avatar_72",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "lila",
+      "name": "Lila",
+      "full": "Lila (MischiefGirl)",
+      "bundle": "optionalab_avatar_73",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "misha",
+      "name": "Misha",
+      "full": "Misha (Racergirl)",
+      "bundle": "optionalab_avatar_04",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "moco_enigma",
+      "name": "Moco \"Thức Tỉnh\"",
+      "full": "Moco \"Thức Tỉnh\" (Moco_Awakening)",
+      "bundle": "optionalab_avatar_16",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "paloma",
+      "name": "Paloma",
+      "full": "Paloma (armsdealer)",
+      "bundle": "optionalab_avatar_05",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "rin",
+      "name": "Rin",
+      "full": "Rin (ShadowGirl)",
+      "bundle": "optionalab_avatar_76",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "shani",
+      "name": "Shani",
+      "full": "Shani (JunkEngineer)",
+      "bundle": "optionalab_avatar_09",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "steffie",
+      "name": "Steffie",
+      "full": "Steffie (Graffitist)",
+      "bundle": "optionalab_avatar_12",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    },
+    {
+      "key": "suzy",
+      "name": "Suzy",
+      "full": "Suzy (Assassingirl)",
+      "bundle": "optionalab_avatar_67",
+      "gender": "female",
+      "families": [
+        "Hair",
+        "Head",
+        "Accessory",
+        "Top",
+        "Bottom",
+        "Shoe",
+        "Idle",
+        "Anim"
+      ],
+      "labels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Mặt",
+        "Accessory": "Mặt nạ"
+      },
+      "virtual": [
+        "Accessory"
+      ],
+      "multi": [],
+      "hiddenFamilies": [
+        "Skin"
+      ],
+      "auto": true,
+      "editions": [
+        "ffmax",
+        "ffth"
+      ],
+      "hidden": false,
+      "familyLabels": {
+        "Hair": "Tóc / Mũ",
+        "Head": "Vẽ mặt",
+        "Accessory": "Mặt nạ",
+        "Top": "Áo",
+        "Bottom": "Quần",
+        "Shoe": "Giày",
+        "Idle": "Dáng đứng",
+        "Anim": "Chuyển động sảnh"
+      },
+      "extraFamilies": [
+        "Idle",
+        "Anim"
+      ],
+      "group": "Nhân vật nữ"
+    }
+  ],
+  "editions": [
+    {
+      "key": "ffth",
+      "name": "Free Fire",
+      "short": "FF Thường",
+      "pkg": "com.dts.freefireth"
+    },
+    {
+      "key": "ffmax",
+      "name": "Free Fire MAX",
+      "short": "FF MAX",
+      "pkg": "com.dts.freefiremax"
+    },
+    {
+      "key": "ffvn",
+      "name": "Free Fire VN",
+      "short": "FF VN",
+      "pkg": "com.garena.ffvn",
+      "data": "ffth"
+    }
+  ],
+  "platforms": [
+    {
+      "key": "android",
+      "name": "Android"
+    },
+    {
+      "key": "ios",
+      "name": "iOS"
+    }
+  ],
+  "turnstileSiteKey": "",
+  "googleClientId": "",
+  "googleLoginMode": "redirect",
+  "catalogRev": 635
+}
