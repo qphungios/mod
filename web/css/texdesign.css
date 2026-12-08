@@ -1,0 +1,68 @@
+/* Hộp "Thiết kế riêng" (public/js/texdesign.js, 02/12/2026). Dùng lại .hs-chips / .hs-prompt nên chép hai luật đó vào đây
+   để trang không nạp hoso.css (Studio) vẫn đủ kiểu. */
+.td{display:grid;grid-template-columns:minmax(0,1fr) minmax(280px,340px);gap:18px;align-items:start}
+.td-stage{display:grid;place-items:center;min-height:220px;border-radius:14px;overflow:hidden;background:var(--bg-deep)}
+.td-stage canvas{display:block;max-width:100%;width:auto;height:auto;max-height:62vh}
+.td-side{display:flex;flex-direction:column;gap:12px;min-width:0}
+.td-tabs{display:flex;width:100%}
+.td-tabs button{flex:1;padding:8px 10px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-weight:600;font-size:13px;cursor:pointer}
+.td-tabs button.active{background:var(--segment-active);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.td-range{display:grid;grid-template-columns:86px 1fr;gap:10px;align-items:center;font-size:13px;color:var(--muted)}
+.td-range input{width:100%;accent-color:var(--text)}
+.td-guard{display:flex;align-items:center;gap:10px;margin-top:10px;font-size:13px}
+.td-guard-seg{display:flex;flex:1;max-width:260px}
+.td-guard-seg button{flex:1;padding:6px 8px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-weight:600;font-size:12.5px;cursor:pointer}
+.td-guard-seg button.active{background:var(--segment-active);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.td-drift{margin-top:8px;color:var(--warn)}
+.td-mend{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:13px;cursor:pointer}
+.td-mend input{accent-color:var(--text)}
+.td-step{display:flex;align-items:center;gap:10px;padding:10px 12px;border-radius:12px;background:var(--fill)}
+.td-step.col{flex-direction:column;align-items:stretch}
+.td-step .row{gap:10px}
+.td-step>div,.td-step .row>div{flex:1;min-width:0}
+.td-step b{display:block;font-size:13.5px}
+.td-step small{display:block;color:var(--muted);font-size:12px}
+.td-step .num{flex:none;display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--fill-strong);font-size:12px;font-weight:700}
+.td-foot{gap:8px;margin-top:4px}
+.td .hs-chips{display:flex;flex-wrap:wrap;gap:6px}
+.td .hs-chips button{padding:6px 12px;border-radius:999px;border:1px solid var(--line,rgba(127,127,127,.25));background:transparent;color:var(--muted);font-size:12.5px;cursor:pointer}
+.td .hs-chips button.active{background:var(--segment-active);color:var(--text);border-color:transparent}
+.td .hs-prompt{white-space:pre-wrap;word-break:break-word;font:inherit;font-size:12.5px;line-height:1.5;padding:10px 12px;border-radius:12px;background:var(--bg-deep);color:var(--text);margin:0;max-height:180px;overflow:auto}
+.td-badge{display:inline-block;margin-top:3px;padding:1px 7px;border-radius:999px;background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff;font-size:10.5px;font-weight:700}
+/* chọn mảnh (món có nhiều ảnh màu) */
+.td-pieces{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:10px;margin-top:12px}
+.td-piece{display:flex;flex-direction:column;align-items:center;gap:3px;padding:10px;border:0;border-radius:14px;background:var(--fill);color:var(--text);cursor:pointer;font:inherit}
+.td-piece:hover{background:var(--fill-strong)}
+.td-piece small{color:var(--muted);font-size:12px}
+.td-piece-img{display:block;width:100%;aspect-ratio:1;border-radius:10px;overflow:hidden;background:var(--bg-deep)}
+.td-piece-img img{width:100%;height:100%;object-fit:contain;display:block}
+/* nút "Thiết kế" trên từng món đã chọn ở Studio (.pick của style.css; nút × giữ margin-left:auto nên nút này đứng ngay trước) */
+.pick .ds{margin-left:auto;flex:none;border:0;border-radius:999px;padding:5px 11px;background:var(--fill-strong);color:var(--text);font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap}
+.pick .ds:hover{filter:brightness(1.08)}
+.pick .ds.on{background:linear-gradient(135deg,#7c3aed,#db2777);color:#fff}
+.pick .ds+.x{margin-left:0}
+.pick>div{min-width:0}
+/* Mod lẻ, bước 2: thanh "thiết kế ngay trên item đang có" (03/12/2026 bản 281, items.js startSelf) */
+.td-self{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px;border-radius:14px;background:var(--fill);font-size:13.5px;line-height:1.4}
+.td-self span{min-width:0}
+.td-self .btn{flex:none;white-space:nowrap}
+.td-self.hidden{display:none}
+/* Dán ảnh (04/12/2026): khung xem trước 3D kéo / phóng / xoay hình */
+.td-stage canvas.hidden{display:none}
+.td-stage canvas.td-pv{width:min(100%,62vh);height:auto;aspect-ratio:1;touch-action:none;cursor:grab}
+.td-stage canvas.td-pv:active{cursor:grabbing}
+.td-views{display:flex;flex-wrap:wrap;width:100%}
+.td-views button{flex:1 1 auto;padding:7px 10px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-weight:600;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.td-stage canvas.td-gv{width:min(100%,62vh);height:auto;aspect-ratio:1;touch-action:none;cursor:grab;background:radial-gradient(circle at 50% 42%,rgba(255,255,255,.07),transparent 65%)}
+.td-stage canvas.td-gv:active{cursor:grabbing}
+.td-glhint{margin:6px 0 0;text-align:center}
+.td-glhint.hidden{display:none}
+.td-looks{display:flex;flex-wrap:wrap;width:100%;margin-top:8px}
+.td-looks.hidden{display:none}
+.td-looks button{flex:1 1 auto;padding:6px 9px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-weight:600;font-size:12px;cursor:pointer;white-space:nowrap}
+.td-looks button.active{background:var(--segment-active);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.td-views button.active{background:var(--segment-active);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.td-prow{display:flex;flex-wrap:wrap;gap:6px}
+.td-step.hidden,#tdPEdit.hidden{display:none}
+.td-tabs button{padding:8px 6px}
+@media (max-width:720px){.td{grid-template-columns:1fr}.td-stage canvas{max-height:38vh}.td-stage canvas.td-pv,.td-stage canvas.td-gv{width:min(100%,38vh)}}

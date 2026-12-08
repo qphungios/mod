@@ -1,0 +1,30 @@
+/* Xem trước 3D có chuyển động (public/js/motion3d.js, 04/12/2026) */
+.m3-stage{position:relative;height:min(62vh,560px);min-height:320px;border-radius:16px;overflow:hidden;background:radial-gradient(ellipse 55% 60% at 50% 45%,var(--bg-soft) 0,var(--bg-deep) 70%);touch-action:none;user-select:none;color:var(--muted)}
+.m3-stage canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+.m3-stage canvas:active{cursor:grabbing}
+.m3-cap{position:absolute;left:12px;right:12px;bottom:14px;display:flex;flex-wrap:wrap;gap:6px 10px;justify-content:center;align-items:center;pointer-events:none;text-align:center}
+.m3-cap b{padding:5px 12px;border-radius:999px;background:var(--scrim);color:#fff;font-size:13px;font-weight:600;max-width:100%;overflow-wrap:anywhere}
+.m3-cap small{padding:4px 10px;border-radius:999px;background:var(--scrim);color:#e8e8ee;font-size:12px}
+.m3-cap:empty{display:none}
+.m3-ctl{position:absolute;top:10px;right:10px;display:flex;flex-direction:column;border-radius:12px;overflow:hidden;background:var(--scrim);backdrop-filter:blur(6px)}
+.m3-ctl button{width:40px;height:40px;border:0;border-bottom:1px solid rgba(255,255,255,.1);background:transparent;color:#fff;font-size:16px;cursor:pointer}
+.m3-ctl button:last-child{border-bottom:0;font-size:12.5px;font-weight:700}
+.m3-ctl button:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.m3-bar{position:absolute;left:0;right:0;bottom:0;height:3px;background:transparent}
+.m3-bar i{display:block;height:100%;width:0;background:var(--accent);opacity:.55}
+.m3-noGl .m3-flat{color:var(--text)}
+.m3-gender{display:flex;gap:6px;margin:0 0 10px;padding:3px;border-radius:999px;background:var(--segment);width:max-content;max-width:100%}
+.m3-gender button{padding:6px 14px;border:0;border-radius:999px;background:transparent;color:var(--muted);font-weight:600;font-size:13px;cursor:pointer}
+.m3-gender button.active{background:var(--segment-active);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.m3-sub{margin:-4px 0 10px}
+.m3-note{margin:10px 0 0}
+.mv3{flex:none;padding:6px 10px;border:0;border-radius:999px;background:var(--fill-strong);color:var(--text);font-weight:600;font-size:12.5px;cursor:pointer;white-space:nowrap}
+.mv3:hover{background:var(--hover)}
+/* đang tải: vòng quay giữa khung */
+.m3-busy::after{content:"";position:absolute;left:50%;top:45%;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:3px solid rgba(255,255,255,.18);border-top-color:var(--accent);animation:m3spin .8s linear infinite;pointer-events:none}
+@keyframes m3spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.m3-busy::after{animation-duration:2.4s}}
+/* nút 3D nhỏ trên ô chọn bộ hoạt ảnh (/anims) */
+.thumb .mv3-tile{position:absolute;left:6px;bottom:6px;z-index:2;padding:4px 9px;font-size:11.5px;background:var(--scrim);color:#fff;backdrop-filter:blur(4px)}
+.thumb .mv3-tile:hover{background:var(--accent)}
+@media (max-width:600px){.m3-stage{height:58vh;min-height:300px}}

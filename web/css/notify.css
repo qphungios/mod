@@ -1,0 +1,70 @@
+/* Chuông thông báo (04/12/2026): nút chuông ở thanh trên + bảng thông báo. common.js tự nạp file này (không sửa từng trang). */
+.ntf-btn{position:relative;width:40px;height:40px;border-radius:50%;border:0;background:var(--fill);display:grid;place-items:center;cursor:pointer;color:var(--text);flex:none;transition:background .15s}
+.ntf-btn:hover,.ntf-btn[aria-expanded="true"]{background:var(--fill-strong)}
+.ntf-btn svg{width:19px;height:19px;transform-origin:50% 12%}
+.ntf-btn.is-ring svg{animation:ntf-ring 1.1s ease-in-out 2}
+.ntf-count{position:absolute;top:2px;right:1px;min-width:17px;height:17px;padding:0 4px;border-radius:999px;background:#ff3b5c;color:#fff;font-size:10.5px;font-weight:800;line-height:17px;text-align:center;box-shadow:0 0 0 2px var(--topbar-bg);pointer-events:none}
+.ntf-count[hidden]{display:none}
+@keyframes ntf-ring{0%,100%{transform:rotate(0)}15%{transform:rotate(14deg)}30%{transform:rotate(-12deg)}45%{transform:rotate(9deg)}60%{transform:rotate(-6deg)}75%{transform:rotate(3deg)}}
+
+.ntf-panel{position:fixed;z-index:70;top:calc(var(--topbar) - 4px);right:max(14px,calc((100vw - 1280px) / 2 + 14px));width:min(400px,calc(100vw - 20px));max-height:min(560px,calc(100vh - var(--topbar) - 20px));display:flex;flex-direction:column;
+  background:var(--bg-elev);color:var(--text);border-radius:20px;box-shadow:0 0 0 1px var(--line),var(--modal-shadow);overflow:hidden;transform-origin:top right;animation:ntf-in .16s ease-out}
+.ntf-panel[hidden]{display:none}
+@keyframes ntf-in{from{opacity:0;transform:translateY(-6px) scale(.98)}to{opacity:1;transform:none}}
+.ntf-head{display:flex;align-items:center;gap:8px;padding:14px 16px 8px}
+.ntf-head h3{margin:0;font-size:16px;flex:1}
+.ntf-link{border:0;background:none;color:var(--muted);font:inherit;font-size:12.5px;font-weight:600;cursor:pointer;padding:6px 8px;border-radius:10px}
+.ntf-link:hover{background:var(--hover);color:var(--text)}
+.ntf-x{border:0;background:var(--fill);color:var(--text);width:30px;height:30px;border-radius:50%;cursor:pointer;font-size:18px;line-height:1;display:none}
+.ntf-tabs{display:flex;gap:4px;padding:2px 12px 10px;box-shadow:inset 0 -1px 0 var(--line)}
+.ntf-tab{border:0;background:none;color:var(--muted);font:inherit;font-size:13px;font-weight:600;padding:7px 12px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:6px}
+.ntf-tab:hover{background:var(--hover);color:var(--text)}
+.ntf-tab.on{background:var(--chip-active-bg);color:var(--chip-active-text)}
+.ntf-tab i{font-style:normal;min-width:16px;height:16px;padding:0 4px;border-radius:999px;background:#ff3b5c;color:#fff;font-size:10px;line-height:16px;text-align:center}
+.ntf-list{overflow:auto;overscroll-behavior:contain;padding:6px}
+.ntf-item{position:relative;display:flex;gap:12px;align-items:flex-start;padding:11px 12px;border-radius:14px;color:inherit;text-decoration:none;cursor:default}
+a.ntf-item{cursor:pointer}
+a.ntf-item:hover{background:var(--hover)}
+.ntf-item.is-new{background:color-mix(in srgb,var(--fill) 70%,transparent)}
+.ntf-item.is-new::after{content:"";position:absolute;top:16px;right:12px;width:8px;height:8px;border-radius:50%;background:#ff3b5c}
+.ntf-ic{width:36px;height:36px;border-radius:12px;display:grid;place-items:center;flex:none;background:var(--fill);color:var(--text)}
+.ntf-ic svg{width:18px;height:18px}
+.ntf-ic.k-update{background:color-mix(in srgb,var(--ios) 18%,transparent);color:var(--ios)}
+.ntf-ic.k-report{background:color-mix(in srgb,var(--warn) 18%,transparent);color:var(--warn)}
+.ntf-ic.k-report.ok{background:color-mix(in srgb,var(--ok) 18%,transparent);color:var(--ok)}
+.ntf-ic.k-coins,.ntf-ic.k-refund{background:var(--badge-bg);color:var(--coin)}
+.ntf-body{min-width:0;flex:1;padding-right:12px}
+.ntf-title{font-size:13.5px;font-weight:700;line-height:1.35;overflow-wrap:anywhere}
+.ntf-text{font-size:12.8px;color:var(--muted);line-height:1.45;margin-top:2px;white-space:pre-wrap;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.ntf-time{font-size:11.5px;color:var(--faint);margin-top:4px}
+.ntf-empty{padding:34px 20px;text-align:center;color:var(--muted);font-size:13.5px}
+.ntf-empty svg{width:34px;height:34px;opacity:.45;display:block;margin:0 auto 8px}
+.ntf-empty .btn{margin-top:10px}
+.ntf-scrim{position:fixed;inset:0;z-index:69;background:transparent}
+
+@media (max-width:560px){
+  .ntf-btn{width:36px;height:36px}
+  .ntf-panel{top:auto;bottom:0;right:0;left:0;width:100%;max-height:82vh;border-radius:22px 22px 0 0;transform-origin:bottom center;animation-name:ntf-up;padding-bottom:env(safe-area-inset-bottom)}
+  .ntf-scrim{background:var(--scrim)}
+  .ntf-x{display:block}
+  @keyframes ntf-up{from{transform:translateY(24px);opacity:.6}to{transform:none;opacity:1}}
+}
+/* Điện thoại (đa số người dùng): nút sáng / tối đã chuyển vào menu ("Chế độ tối") để tên web không bị lấp; màn hẹp khe 8 px */
+@media (max-width:420px){
+  .topbar-in{gap:8px;padding:0 14px}
+}
+/* Mục "Giao diện" trong menu bên: một hàng như link menu, ô chọn Hệ thống / Sáng / Tối nằm bên phải (user: gọn hơn hàng 3 nút) */
+.side-theme{display:flex;align-items:center;gap:12px;padding:6px 8px 6px 12px;border-radius:12px;color:var(--muted);font-weight:600;font-size:14.5px;cursor:pointer;transition:background .25s ease,color .25s ease}
+.side-theme:hover{background:var(--hover);color:var(--text)}
+.side-theme .ic{width:22px;height:22px;display:grid;place-items:center;flex:none}
+.side-theme .ic svg{width:18px;height:18px;display:block}
+.side-theme-l{flex:1;min-width:0}
+.theme-sel{position:relative;flex:none}
+.theme-sel::after{content:"";position:absolute;right:11px;top:50%;width:6px;height:6px;margin-top:-5px;border:solid var(--muted);border-width:0 1.6px 1.6px 0;transform:rotate(45deg);pointer-events:none}
+.theme-sel select{appearance:none;-webkit-appearance:none;border:0;background:var(--segment);color:var(--text);font:inherit;font-size:13px;font-weight:600;
+  height:32px;padding:0 28px 0 12px;border-radius:10px;cursor:pointer}
+.theme-sel select:hover{background:var(--fill-strong)}
+.theme-sel select:focus-visible{outline:2px solid var(--ios);outline-offset:1px}
+.theme-sel option{background:var(--bg-elev);color:var(--text)}
+body.ntf-lock{overflow:hidden}
+@media (prefers-reduced-motion:reduce){.ntf-panel{animation:none}.ntf-btn.is-ring svg{animation:none}}

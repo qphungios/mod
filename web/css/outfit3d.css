@@ -1,0 +1,44 @@
+/* Xem cả bộ 3D ở Studio (04/12/2026, public/js/outfit3d.js) */
+.o3d{margin:0 0 12px}
+.o3d.hidden{display:none}
+.o3d-stage{position:relative;height:360px;border-radius:var(--radius-sm);overflow:hidden;
+  background:radial-gradient(120% 80% at 50% 18%,var(--bg-elev) 0%,var(--bg-soft) 62%,var(--bg-deep) 100%)}
+.o3d-cv{display:block;width:100%;height:100%;touch-action:none;cursor:grab}
+.o3d-cv:active{cursor:grabbing}
+.o3d-cv.hidden{display:none}
+.o3d-sw{object-fit:contain;image-rendering:auto}
+.o3d-msg{position:absolute;left:10px;right:10px;bottom:10px;padding:8px 10px;border-radius:12px;background:var(--toast-bg);
+  color:var(--toast-text,#fff);font-size:12px;line-height:1.45;text-align:center;opacity:.94}
+.o3d-msg.hidden{display:none}
+.o3d-msg.o3d-note{background:var(--badge-bg);color:var(--badge-text)}
+.o3d-msg .btn{margin-left:6px;vertical-align:middle}
+.o3d-spinner{display:inline-block;width:11px;height:11px;margin-right:7px;vertical-align:-1px;border-radius:50%;
+  border:2px solid currentColor;border-right-color:transparent;animation:o3dspin .8s linear infinite}
+@keyframes o3dspin{to{transform:rotate(360deg)}}
+.o3d-bar{display:flex;gap:8px;align-items:center;margin-top:8px}
+.o3d-views{display:flex;flex:1 1 auto;padding:3px;border-radius:999px;background:var(--segment)}
+.o3d-views button,.o3d-spin,.o3d-shot{flex:1 1 auto;padding:6px 8px;border:0;border-radius:999px;background:transparent;color:var(--muted);
+  font-weight:600;font-size:12px;cursor:pointer;white-space:nowrap}
+.o3d-views button.active{background:var(--segment-active);color:var(--text);box-shadow:0 1px 3px rgba(0,0,0,.12)}
+.o3d-spin,.o3d-shot{flex:0 0 auto;background:var(--segment)}
+.o3d-shot:disabled{opacity:.55;cursor:progress}
+.o3d-spin.active{background:var(--chip-active-bg);color:var(--chip-active-text)}
+.o3d-hint{margin:6px 0 0;text-align:center}
+#o3dBtn.active{background:var(--chip-active-bg);color:var(--chip-active-text)}
+@media (max-width:640px){.o3d-stage{height:320px}}
+
+/* 04/12 đêm: hiệu ứng + dáng đứng / chuyển động trong khung xem */
+.o3d-stage.o3d-fx,:root[data-theme="light"] .o3d-stage.o3d-fx{background:radial-gradient(120% 95% at 50% 30%,#3a3d48 0%,#22242b 62%,#16171c 100%)}
+.o3d-extra{margin-top:6px}
+.o3d-extra.hidden,.o3d-tg.hidden,.o3d-sim.hidden{display:none}
+.o3d-tg{flex:1 1 0;padding:6px 8px;border:0;border-radius:999px;background:var(--segment);color:var(--muted);font-weight:600;font-size:12px;cursor:pointer;white-space:nowrap}
+.o3d-tg.active{background:var(--chip-active-bg);color:var(--chip-active-text)}
+.o3d-sim{margin:4px 0 0;text-align:center}
+.o3d-gsel{margin:0 0 10px}
+
+/* 05/12: nút Chụp ảnh; màn hẹp thu khoảng đệm để 6 nút vừa một hàng */
+@media (max-width:420px){.o3d-bar{gap:5px}.o3d-views button,.o3d-spin,.o3d-shot{padding:6px 6px;font-size:11.5px}}
+
+/* 05/12 (D1): khung Xem 3D trang phuc Mod le nam trong hop (modal) -> cao hon khung Studio */
+.o3d-wear .o3d-stage{height:min(62vh,560px)}
+@media (max-width:640px){.o3d-wear .o3d-stage{height:min(58vh,440px)}}
